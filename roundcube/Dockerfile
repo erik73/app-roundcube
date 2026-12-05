@@ -35,7 +35,7 @@ RUN apk add --no-cache \
     php84-ctype=8.4.28-r0 \
     php84-zip=8.4.28-r0 \
     php84-gd=8.4.28-r0 \
-    php84-pecl-imagick=3.8.1-r0 \
+    php84-pecl-imagick=3.8.1-r1 \
     php84-xmlwriter=8.4.28-r0 \
     php84-fileinfo=8.4.28-r0 \
     php84-exif=8.4.28-r0 \
